@@ -2,159 +2,168 @@
 
 const LANG = {
   en: {
-  // Language bar
-  'lang.en': 'English',
-  'lang.fr': 'Français',
-
-  // Header
-  'header.title': 'Cover Letter Generator',
-  'header.home': 'Home',
-  'header.privacy': 'Privacy',
-  'header.terms': 'Terms',
-
-  // Hero
-  'hero.h1': 'Cover Letter Generator',
-  'hero.p': 'Create professional, modern, or creative cover letters in seconds. Fill in your details and get a ready-to-use cover letter.',
-
-  // Form panel
-  'form.title': 'Your Details',
-  'form.full_name': 'Full Name',
-  'form.email': 'Email',
-  'form.phone': 'Phone',
-  'form.company': 'Company Name',
-  'form.hiring_manager': 'Hiring Manager Name',
-  'form.position': 'Position',
-  'form.skills': 'Your Skills / Experience',
-  'form.why': 'Why You Want This Job',
-  'form.achievements': 'Achievements',
-  'form.template': 'Template Style',
-  'form.template_professional': 'Professional',
-  'form.template_modern': 'Modern',
-  'form.template_creative': 'Creative',
-
-  // Preview panel
-  'preview.title': 'Your Cover Letter',
-  'preview.placeholder': 'Fill in the form on the left to see your cover letter preview here.',
-  'preview.copy': '📋 Copy to Clipboard',
-  'preview.print': '🖨️ Print',
-  'preview.export': '⬇️ Export as Text',
-  'preview.copied': 'Copied to clipboard!',
-
-  // Templates - Professional
-  'template.professional.subject': 'Application for {position}',
-  'template.professional.salutation': 'Dear {manager},',
-  'template.professional.intro': 'I am writing to formally apply for the position of {position} at {company}. With my background and skills, I am confident that I would be a valuable addition to your team.',
-  'template.professional.skills': 'Throughout my career, I have developed strong skills in {skills}. My experience has prepared me well to contribute effectively at {company} from day one.',
-  'template.professional.why': 'I am particularly drawn to {company} because {why}. I admire the organization\'s reputation and would be honored to contribute to its continued success.',
-  'template.professional.achievements': 'Among my key accomplishments are {achievements}. I am eager to bring this track record of success to {company}.',
-  'template.professional.closing': 'Thank you for considering my application. I look forward to the opportunity to discuss how my skills and experience align with the needs of your team.',
-  'template.professional.signoff': 'Sincerely,',
-  'template.professional.name': '{full_name}',
-  'template.professional.contact': '{email} | {phone}',
-
-  // Templates - Modern
-  'template.modern.subject': 'Application — {position} at {company}',
-  'template.modern.salutation': 'Hi {manager},',
-  'template.modern.intro': 'I\'m excited to apply for the {position} role at {company}. I\'ve been following {company}\'s work and I\'m thrilled at the prospect of contributing to your team.',
-  'template.modern.skills': 'I bring hands-on experience in {skills} — skills that I believe directly align with what you\'re looking for in this role.',
-  'template.modern.achievements': 'Some highlights from my experience: {achievements}. I\'m proud of what I\'ve accomplished and excited about what I could achieve at {company}.',
-  'template.modern.why': 'What draws me to {company} is {why}. I\'m looking for a role where I can make an impact, and I see that opportunity here.',
-  'template.modern.closing': 'I\'d love the chance to chat more about how I can contribute. Thanks for your time and consideration!',
-  'template.modern.signoff': 'Best regards,',
-  'template.modern.name': '{full_name}',
-  'template.modern.contact': '{email} | {phone}',
-
-  // Templates - Creative
-  'template.creative.subject': 'Let\'s Build Something Great — {position} at {company}',
-  'template.creative.salutation': 'Dear {manager},',
-  'template.creative.intro': 'Great teams are built on great stories. Here\'s mine: I\'m {full_name}, and I believe the {position} role at {company} is where my next chapter begins.',
-  'template.creative.skills': 'My journey has taken me through {skills}. Each step has equipped me with unique perspectives and capabilities that I\'m eager to apply at {company}.',
-  'template.creative.achievements': 'Along the way, I\'ve achieved {achievements}. But numbers and titles only tell part of the story — what drives me is the impact behind them.',
-  'template.creative.why': 'Why {company}? Because {why}. Your mission resonates with me, and I want to help write the next chapter of that story.',
-  'template.creative.closing': 'I would love the opportunity to bring my energy, creativity, and dedication to {company}. Let\'s talk soon.',
-  'template.creative.signoff': 'With enthusiasm,',
-  'template.creative.name': '{full_name}',
-  'template.creative.contact': '{email} | {phone}',
-
-  // Footer
-  'footer.tools': 'Our Tools',
-  'footer.legal': 'Legal',
-  'footer.privacy': 'Privacy Policy',
-  'footer.terms': 'Terms of Service',
-  'footer.contact_label': 'Contact',
-  'footer.contact': 'contact@conan-nexus.com',
-  'footer.company': 'Conan Holding — SIREN 978316909 — Parempuyre, France',
-  'footer.copyright': '© 2026 Conan Holding. All rights reserved.',
-  'footer.pseudo': 'Pseudo Generator',
-  'footer.maze': 'Maze Creator',
-  'footer.deadline': 'Deadline Calculator',
-  'footer.tap': 'Tap Tempo',
-  'footer.ruler': 'Actual Ruler',
-  'footer.stylish': 'Stylish Text',
-  'footer.password': 'Password Check',
-  'footer.palette': 'Color Palette',
-
-  // Legal
-  'legal.privacy.title': 'Privacy Policy',
-  'legal.terms.title': 'Terms of Service',
+    "lang.en": "English",
+    "lang.fr": "Fran\u00e7ais",
+    "header.title": "Cover Letter Generator",
+    "header.home": "Home",
+    "header.privacy": "Privacy",
+    "header.terms": "Terms",
+    "hero.h1": "Cover Letter Generator",
+    "hero.p": "Create professional, modern, or creative cover letters in seconds.",
+    "form.title": "Your Details",
+    "form.full_name": "Full Name",
+    "form.email": "Email",
+    "form.phone": "Phone",
+    "form.company": "Company Name",
+    "form.hiring_manager": "Hiring Manager Name",
+    "form.position": "Position",
+    "form.skills": "Your Skills / Experience",
+    "form.why": "Why You Want This Job",
+    "form.achievements": "Achievements",
+    "form.template": "Template Style",
+    "form.template_professional": "Professional",
+    "form.template_modern": "Modern",
+    "form.template_creative": "Creative",
+    "preview.title": "Your Cover Letter",
+    "preview.copied": "Copied!",
+    "preview.copied_msg": "Copied to clipboard!",
+    "preview.print": "Print",
+    "preview.export": "Export as Text",
+    "preview.select_template": "Select a template",
+    "footer.tools": "Our Tools",
+    "footer.legal": "Informations L\u00e9gales",
+    "footer.privacy": "Privacy",
+    "footer.terms": "Terms",
+    "footer.copyright": "\u00a9 2026. All rights reserved.",
+    "template.professional.subject": "Application for {position}",
+    "template.professional.salutation": "Dear {manager},",
+    "template.professional.intro": "I am writing to apply for the {position} role at {company}. With my background in {skills}, I am confident I can contribute to your team.",
+    "template.professional.skills": "My experience includes {skills}. I believe my expertise aligns perfectly with what you are looking for.",
+    "template.professional.why": "I am drawn to {company} because {why}. I would be honored to contribute to your success.",
+    "template.professional.achievements": "Key achievements: {achievements}.",
+    "template.professional.closing": "I look forward to hearing from you. Thank you for your consideration.",
+    "template.professional.signoff": "Sincerely,",
+    "template.modern.subject": "Application \u2014 {position} at {company}",
+    "template.modern.salutation": "Hi {manager},",
+    "template.modern.intro": "I am excited to apply for the {position} role at {company}.",
+    "template.modern.skills": "I bring hands-on experience in {skills} that directly aligns with this role.",
+    "template.modern.achievements": "Highlights: {achievements}.",
+    "template.modern.why": "What draws me to {company} is {why}.",
+    "template.modern.closing": "I would love to chat more about how I can contribute.",
+    "template.modern.signoff": "Best regards,",
+    "template.creative.subject": "Let\u2019s Build Something Great \u2014 {position} at {company}",
+    "template.creative.salutation": "Dear Hiring Team,",
+    "template.creative.intro": "Great teams are built on great stories. I am {full_name}, and I believe the {position} role at {company} is my next chapter.",
+    "template.creative.skills": "My journey through {skills} has prepared me for this moment.",
+    "template.creative.achievements": "Along the way I achieved {achievements}.",
+    "template.creative.why": "I choose {company} because {why}.",
+    "template.creative.closing": "I would love to meet and share my vision.",
+    "template.creative.signoff": "With enthusiasm,",
   },
-    fr: {
-    'lang.en': 'Anglais',
-    'lang.fr': 'Fran\u00e7ais',
-    'header.title': 'G\u00e9n\u00e9rateur de Lettre de Motivation',
-    'header.home': 'Accueil',
-    'header.privacy': 'Confidentialit\u00e9',
-    'header.terms': 'CGU',
-    'hero.h1': 'G\u00e9n\u00e9rateur de Lettre de Motivation',
-    'hero.p': 'Cr\u00e9ez des lettres de motivation professionnelles, modernes ou cr\u00e9atives en quelques secondes.',
-    'form.title': 'Vos Informations',
-    'form.full_name': 'Nom Complet',
-    'form.email': 'Email',
-    'form.phone': 'T\u00e9l\u00e9phone',
-    'form.company': 'Nom de l\u2019Entreprise',
-    'form.hiring_manager': 'Nom du Responsable',
-    'form.position': 'Poste',
-    'form.skills': 'Comp\u00e9tences / Exp\u00e9rience',
-    'form.why': 'Pourquoi ce poste',
-    'form.achievements': 'R\u00e9alisations',
-    'form.template': 'Style de Mod\u00e8le',
-    'form.template_professional': 'Professionnel',
-    'form.template_modern': 'Moderne',
-    'form.template_creative': 'Cr\u00e9atif',
-    'preview.title': 'Aper\u00e7u',
-    'preview.copied': 'Copi\u00e9',
-    'preview.copied_msg': 'Copi\u00e9 dans le presse-papier !',
-    'preview.print': 'Imprimer',
-    'preview.export': 'Exporter',
-    'preview.select_template': 'S\u00e9lectionnez un mod\u00e8le',
-    'footer.tools': 'Nos Outils',
-    'footer.legal': 'Informations L\u00e9gales',
-    'footer.privacy': 'Confidentialit\u00e9',
-    'footer.terms': 'Conditions',
-    'footer.copyright': '\u00a9 2026. Tous droits r\u00e9serv\u00e9s.',
-    'template.professional.subject': 'Candidature au poste de {position}',
-    'template.professional.salutation': 'Cher\u00b7Ch\u00e8re {manager},',
-    'template.professional.intro': 'Je postule avec int\u00e9r\u00eat au poste de {position} chez {company}. Mes comp\u00e9tences en {skills} correspondent \u00e0 vos besoins.',
-    'template.professional.skills': 'Mon parcours m\u2019a permis de d\u00e9velopper des comp\u00e9tences solides en {skills}. Mon expertise sera un atout pour {company}.',
-    'template.professional.why': 'Je souhaite rejoindre {company} car {why}. Votre r\u00e9putation correspond \u00e0 mes aspirations.',
-    'template.professional.achievements': 'R\u00e9alisations : {achievements}. Ces exp\u00e9riences m\u2019ont pr\u00e9par\u00e9 \u00e0 relever les d\u00e9fis de ce poste.',
-    'template.professional.closing': 'Je serais ravi de vous rencontrer pour discuter de ma candidature. Dans l\u2019attente de votre retour, cordialement.',
-    'template.professional.signoff': 'Cordialement,',
-    'template.modern.subject': 'Candidature \u2014 {position} chez {company}',
-    'template.modern.salutation': 'Bonjour {manager},',
-    'template.modern.intro': 'Passionn\u00e9 par le poste de {position}, je soumets ma candidature chez {company}. Mon exp\u00e9rience en {skills} correspond \u00e0 vos besoins.',
-    'template.modern.skills': 'Mes comp\u00e9tences en {skills} me rendent imm\u00e9diatement op\u00e9rationnel.',
-    'template.modern.achievements': 'R\u00e9sultats cl\u00e9s : {achievements}. Ces succ\u00e8s parlent d\u2019eux-m\u00eames.',
-    'template.modern.why': 'Je veux rejoindre {company} car {why}. Je veux contribuer \u00e0 votre succ\u00e8s.',
-    'template.modern.closing': 'Au plaisir d\u2019\u00e9changer sur ma candidature !',
-    'template.modern.signoff': 'Bien cordialement,',
-    'template.creative.subject': 'Construisons Ensemble \u2014 {position} chez {company}',
-    'template.creative.salutation': 'Cher recruteur,',
-    'template.creative.intro': 'Je m\u2019appelle {full_name} et je veux rejoindre {company}. Mon parcours atypique en {skills} est exactement ce qu\u2019il vous faut.',
-    'template.creative.skills': 'Mes comp\u00e9tences : {skills}. Je les ai d\u00e9velopp\u00e9es avec passion pour les mettre au service de {company}.',
-    'template.creative.achievements': 'Mes plus grandes fiert\u00e9s : {achievements}. J\u2019apporterai cette m\u00eame \u00e9nergie chez {company}.',
-    'template.creative.why': 'Je choisis {company} parce que {why}. Je veux participer \u00e0 cette aventure.',
-    'template.creative.closing': 'J\u2019aimerais vous parler de ma vision. Au plaisir de vous rencontrer !',
-    'template.creative.signoff': 'Avec enthousiasme,',
+  fr: {
+    "lang.en": "Anglais",
+    "lang.fr": "Fran\u00e7ais",
+    "header.title": "G\u00e9n\u00e9rateur de Lettre de Motivation",
+    "header.home": "Accueil",
+    "header.privacy": "Confidentialit\u00e9",
+    "header.terms": "CGU",
+    "hero.h1": "G\u00e9n\u00e9rateur de Lettre de Motivation",
+    "hero.p": "Cr\u00e9ez des lettres de motivation en quelques secondes.",
+    "form.title": "Vos Informations",
+    "form.full_name": "Nom Complet",
+    "form.email": "Email",
+    "form.phone": "T\u00e9l\u00e9phone",
+    "form.company": "Nom de l\u2019Entreprise",
+    "form.hiring_manager": "Nom du Responsable",
+    "form.position": "Poste",
+    "form.skills": "Comp\u00e9tences",
+    "form.why": "Pourquoi ce poste",
+    "form.achievements": "R\u00e9alisations",
+    "form.template": "Style de Mod\u00e8le",
+    "form.template_professional": "Professionnel",
+    "form.template_modern": "Moderne",
+    "form.template_creative": "Cr\u00e9atif",
+    "preview.title": "Aper\u00e7u",
+    "preview.copied": "Copi\u00e9",
+    "preview.copied_msg": "Copi\u00e9 dans le presse-papier !",
+    "preview.print": "Imprimer",
+    "preview.export": "Exporter",
+    "preview.select_template": "Choisir un mod\u00e8le",
+    "footer.tools": "Nos Outils",
+    "footer.legal": "Informations L\u00e9gales",
+    "footer.privacy": "Confidentialit\u00e9",
+    "footer.terms": "Conditions",
+    "footer.copyright": "\u00a9 2026. Tous droits r\u00e9serv\u00e9s.",
+    "template.professional.subject": "Candidature \u2014 {position}",
+    "template.professional.salutation": "Cher {manager},",
+    "template.professional.intro": "Je postule au poste de {position} chez {company}. Mes comp\u00e9tences en {skills} correspondent \u00e0 vos besoins.",
+    "template.professional.skills": "Mon parcours en {skills} me permet d\u2019\u00eatre op\u00e9rationnel rapidement.",
+    "template.professional.why": "Je souhaite rejoindre {company} car {why}.",
+    "template.professional.achievements": "R\u00e9alisations cl\u00e9s : {achievements}.",
+    "template.professional.closing": "Dans l\u2019attente de votre retour, cordialement.",
+    "template.professional.signoff": "Cordialement,",
+    "template.modern.subject": "Candidature \u2014 {position} chez {company}",
+    "template.modern.salutation": "Bonjour {manager},",
+    "template.modern.intro": "Passionn\u00e9 par le poste de {position}, je postule chez {company}.",
+    "template.modern.skills": "Mes comp\u00e9tences en {skills} me rendent imm\u00e9diatement op\u00e9rationnel.",
+    "template.modern.achievements": "R\u00e9sultats : {achievements}.",
+    "template.modern.why": "Je veux rejoindre {company} car {why}.",
+    "template.modern.closing": "Au plaisir d\u2019\u00e9changer !",
+    "template.modern.signoff": "Bien cordialement,",
+    "template.creative.subject": "Construisons Ensemble \u2014 {position} chez {company}",
+    "template.creative.salutation": "Bonjour,",
+    "template.creative.intro": "Je m\u2019appelle {full_name} et je veux rejoindre {company}.",
+    "template.creative.skills": "Mes comp\u00e9tences : {skills}.",
+    "template.creative.achievements": "Mes fiert\u00e9s : {achievements}.",
+    "template.creative.why": "Je choisis {company} car {why}.",
+    "template.creative.closing": "Au plaisir de vous rencontrer !",
+    "template.creative.signoff": "Avec enthousiasme,",
   }
 };
+
+let currentLang = "en";
+
+function t(key) {
+  if (LANG[currentLang] && LANG[currentLang][key] !== undefined) {
+    return LANG[currentLang][key];
+  }
+  if (LANG["en"] && LANG["en"][key] !== undefined) {
+    return LANG["en"][key];
+  }
+  return key;
+}
+
+function setLanguage(lang) {
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  document.querySelectorAll(".lang-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.lang === lang);
+  });
+  translatePage();
+}
+
+function translatePage() {
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.dataset.i18n;
+    const txt = t(key);
+    if (txt !== key) el.textContent = txt;
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+    const key = el.dataset.i18nPlaceholder;
+    const txt = t(key);
+    if (txt !== key) el.placeholder = txt;
+  });
+  if (window.updatePreview) {
+    window.updatePreview();
+  }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".lang-btn").forEach(btn => {
+    btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+  });
+  const browserLang = (navigator.language || "").substring(0, 2);
+  if (browserLang === "fr") {
+    setLanguage("fr");
+  }
+});
