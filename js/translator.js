@@ -1,6 +1,7 @@
 /* ===== Translator — EN/FR Bilingual for Cover Letter Generator ===== */
 
-const TRANSLATIONS = {
+const LANG = {
+  en: {
   // Language bar
   'lang.en': 'English',
   'lang.fr': 'Français',
@@ -96,59 +97,64 @@ const TRANSLATIONS = {
   // Legal
   'legal.privacy.title': 'Privacy Policy',
   'legal.terms.title': 'Terms of Service',
+  },
+    fr: {
+    'lang.en': 'Anglais',
+    'lang.fr': 'Fran\u00e7ais',
+    'header.title': 'G\u00e9n\u00e9rateur de Lettre de Motivation',
+    'header.home': 'Accueil',
+    'header.privacy': 'Confidentialit\u00e9',
+    'header.terms': 'CGU',
+    'hero.h1': 'G\u00e9n\u00e9rateur de Lettre de Motivation',
+    'hero.p': 'Cr\u00e9ez des lettres de motivation professionnelles, modernes ou cr\u00e9atives en quelques secondes.',
+    'form.title': 'Vos Informations',
+    'form.full_name': 'Nom Complet',
+    'form.email': 'Email',
+    'form.phone': 'T\u00e9l\u00e9phone',
+    'form.company': 'Nom de l\u2019Entreprise',
+    'form.hiring_manager': 'Nom du Responsable',
+    'form.position': 'Poste',
+    'form.skills': 'Comp\u00e9tences / Exp\u00e9rience',
+    'form.why': 'Pourquoi ce poste',
+    'form.achievements': 'R\u00e9alisations',
+    'form.template': 'Style de Mod\u00e8le',
+    'form.template_professional': 'Professionnel',
+    'form.template_modern': 'Moderne',
+    'form.template_creative': 'Cr\u00e9atif',
+    'preview.title': 'Aper\u00e7u',
+    'preview.copied': 'Copi\u00e9',
+    'preview.copied_msg': 'Copi\u00e9 dans le presse-papier !',
+    'preview.print': 'Imprimer',
+    'preview.export': 'Exporter',
+    'preview.select_template': 'S\u00e9lectionnez un mod\u00e8le',
+    'footer.tools': 'Nos Outils',
+    'footer.legal': 'Informations L\u00e9gales',
+    'footer.privacy': 'Confidentialit\u00e9',
+    'footer.terms': 'Conditions',
+    'footer.copyright': '\u00a9 2026. Tous droits r\u00e9serv\u00e9s.',
+    'template.professional.subject': 'Candidature au poste de {position}',
+    'template.professional.salutation': 'Cher\u00b7Ch\u00e8re {manager},',
+    'template.professional.intro': 'Je postule avec int\u00e9r\u00eat au poste de {position} chez {company}. Mes comp\u00e9tences en {skills} correspondent \u00e0 vos besoins.',
+    'template.professional.skills': 'Mon parcours m\u2019a permis de d\u00e9velopper des comp\u00e9tences solides en {skills}. Mon expertise sera un atout pour {company}.',
+    'template.professional.why': 'Je souhaite rejoindre {company} car {why}. Votre r\u00e9putation correspond \u00e0 mes aspirations.',
+    'template.professional.achievements': 'R\u00e9alisations : {achievements}. Ces exp\u00e9riences m\u2019ont pr\u00e9par\u00e9 \u00e0 relever les d\u00e9fis de ce poste.',
+    'template.professional.closing': 'Je serais ravi de vous rencontrer pour discuter de ma candidature. Dans l\u2019attente de votre retour, cordialement.',
+    'template.professional.signoff': 'Cordialement,',
+    'template.modern.subject': 'Candidature \u2014 {position} chez {company}',
+    'template.modern.salutation': 'Bonjour {manager},',
+    'template.modern.intro': 'Passionn\u00e9 par le poste de {position}, je soumets ma candidature chez {company}. Mon exp\u00e9rience en {skills} correspond \u00e0 vos besoins.',
+    'template.modern.skills': 'Mes comp\u00e9tences en {skills} me rendent imm\u00e9diatement op\u00e9rationnel.',
+    'template.modern.achievements': 'R\u00e9sultats cl\u00e9s : {achievements}. Ces succ\u00e8s parlent d\u2019eux-m\u00eames.',
+    'template.modern.why': 'Je veux rejoindre {company} car {why}. Je veux contribuer \u00e0 votre succ\u00e8s.',
+    'template.modern.closing': 'Au plaisir d\u2019\u00e9changer sur ma candidature !',
+    'template.modern.signoff': 'Bien cordialement,',
+    'template.creative.subject': 'Construisons Ensemble \u2014 {position} chez {company}',
+    'template.creative.salutation': 'Cher recruteur,',
+    'template.creative.intro': 'Je m\u2019appelle {full_name} et je veux rejoindre {company}. Mon parcours atypique en {skills} est exactement ce qu\u2019il vous faut.',
+    'template.creative.skills': 'Mes comp\u00e9tences : {skills}. Je les ai d\u00e9velopp\u00e9es avec passion pour les mettre au service de {company}.',
+    'template.creative.achievements': 'Mes plus grandes fiert\u00e9s : {achievements}. J\u2019apporterai cette m\u00eame \u00e9nergie chez {company}.',
+    'template.creative.why': 'Je choisis {company} parce que {why}. Je veux participer \u00e0 cette aventure.',
+    'template.creative.closing': 'J\u2019aimerais vous parler de ma vision. Au plaisir de vous rencontrer !',
+    'template.creative.signoff': 'Avec enthousiasme,',
+  }
 };
-
-let currentLang = 'en';
-
-function getText(key) {
-  return TRANSLATIONS[key] || key;
-}
-
-function t(key) {
-  return getText(key);
-}
-
-function replacePlaceholders(str, data) {
-  for (const [k, v] of Object.entries(data)) {
-    str = str.replace(new RegExp(`\\{${k}\\}`, 'g'), v || '');
-  }
-  return str;
-}
-
-function setLanguage(lang) {
-  currentLang = lang;
-  document.documentElement.lang = lang;
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.lang === lang);
-  });
-  translatePage();
-}
-
-function translatePage() {
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const key = el.dataset.i18n;
-    el.textContent = t(key);
-  });
-  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
-    const key = el.dataset.i18nPlaceholder;
-    el.placeholder = t(key);
-  });
-
-  // Re-translate the preview if the cover letter generator is loaded
-  if (window.updatePreview) {
-    window.updatePreview();
-  }
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-  // Set up language switcher buttons
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
-  });
-
-  // Check browser language
-  const browserLang = (navigator.language || '').substring(0, 2);
-  if (browserLang === 'fr') {
-    setLanguage('fr');
-  }
-});
