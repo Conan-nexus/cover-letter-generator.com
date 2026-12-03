@@ -439,3 +439,5 @@ footer .legal-links a:hover {
   color: #fff;
   text-decoration: underline;
 }
+header .logo { display: flex; align-items: center; gap: 0.5rem; }
+.logo .logo-img { width: 24px; height: 24px; border-radius: 3px; max-width: 24px; max-height: 24px; }
