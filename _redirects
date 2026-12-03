@@ -1,3 +1,7 @@
+# Ghost routes → 404
 /legal/contact.html /404.html 404
 /legal/contact /404.html 404
 /legal/privacy1 /404.html 404
+
+# .html versions → 308 redirect to clean URL
+/index.html / 308
