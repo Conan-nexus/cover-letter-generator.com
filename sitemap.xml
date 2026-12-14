@@ -15,6 +15,31 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://cover-letter-generator.com/blog/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cover-letter-generator.com/blog/how-to-write-a-cover-letter-that-gets-you-hired-in-2026/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cover-letter-generator.com/blog/cover-letter-templates-the-best-format-for-every-job-type/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cover-letter-generator.com/blog/comment-rediger-une-lettre-de-motivation-qui-vous-fait-embaucher-en-2026/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cover-letter-generator.com/blog/modeles-de-lettre-de-motivation-le-meilleur-format-pour-chaque-type-de-poste/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://cover-letter-generator.com/legal/privacy</loc><priority>0.3</priority></url>
   <url><loc>https://cover-letter-generator.com/legal/terms</loc><priority>0.3</priority></url>
   <url><loc>https://cover-letter-generator.com/legal/mentions-legales</loc><priority>0.3</priority></url>
