@@ -2,6 +2,8 @@
 
 const LANG = {
   en: {
+    "site.title": "Cover Letter Generator & Builder — Free Online Creator No Sign Up",
+    "site.desc": "Create a professional cover letter for free with our cover letter generator and builder. Choose from modern templates and get your job-winning letter in seconds — no sign up.",
     "lang.en": "English",
     "lang.fr": "Fran\u00e7ais",
     "header.title": "Cover Letter Generator",
