@@ -87,6 +87,7 @@ const LANG = {
     "faq.a3": "Yes. The generator includes Copy to Clipboard, Print, and Export as Text buttons.",
     "faq.q4": "Do I need an account to use it?",
     "faq.a4": "No account or registration is required. Just fill in the form and generate your letter instantly.",
+    "geo_def": "<strong>Cover Letter Generator</strong> is a free online tool that helps you create professional cover letters in minutes. Choose from customizable templates and download your letter as PDF or DOCX."
   },
   fr: {
     "lang.en": "Anglais",
@@ -172,6 +173,7 @@ const LANG = {
     "faq.a3": "Oui. Le générateur inclut les boutons Copier, Imprimer et Exporter en texte.",
     "faq.q4": "Dois-je créer un compte pour l'utiliser ?",
     "faq.a4": "Aucun compte ni inscription n'est nécessaire. Remplissez simplement le formulaire et générez votre lettre instantanément.",
+    "geo_def": "<strong>Générateur de lettre de motivation</strong> est un outil en ligne gratuit qui vous aide à créer des lettres de motivation professionnelles en quelques minutes. Choisissez parmi des modèles personnalisables et téléchargez votre lettre au format PDF ou DOCX."
   }
 };
 

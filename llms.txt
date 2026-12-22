@@ -1,0 +1,14 @@
+# Cover Letter Generator
+
+## Description
+Free online cover letter generator and builder. Create professional, modern, or creative cover letters in minutes with customizable templates. Download as PDF or DOCX — no sign up required.
+
+## Key Features
+- Three template styles: Professional, Modern, Creative
+- Real-time preview
+- Copy to clipboard, print, or export as text
+- Free, no registration required
+- Bilingual: English and French
+
+## URL
+https://cover-letter-generator.com
