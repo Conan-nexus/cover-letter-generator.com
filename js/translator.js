@@ -87,7 +87,26 @@ const LANG = {
     "faq.a3": "Yes. The generator includes Copy to Clipboard, Print, and Export as Text buttons.",
     "faq.q4": "Do I need an account to use it?",
     "faq.a4": "No account or registration is required. Just fill in the form and generate your letter instantly.",
-    "geo_def": "<strong>Cover Letter Generator</strong> is a free online tool that helps you create professional cover letters in minutes. Choose from customizable templates and download your letter as PDF or DOCX."
+    "geo_def": "<strong>Cover Letter Generator</strong> is a free online tool that helps you create professional cover letters in minutes. Choose from customizable templates and download your letter as PDF or DOCX.",
+    "header.resign": "Resignation Letter",
+    "resign.title": "Resignation Letter Generator — Free Online Tool | Cover Letter Generator",
+    "resign.desc": "Generate a professional resignation letter in seconds. Choose from standard, grateful, or short templates. Free online resignation letter generator, no sign up.",
+    "resign.h1": "Resignation Letter Generator",
+    "resign.subtitle": "Create a professional resignation letter in seconds — no sign up required",
+    "resign.form_title": "Your Details",
+    "resign.name": "Full Name",
+    "resign.position": "Your Position",
+    "resign.company": "Company Name",
+    "resign.manager": "Manager Name",
+    "resign.last_day": "Last Working Day",
+    "resign.template": "Template Style",
+    "resign.template_standard": "Standard",
+    "resign.template_grateful": "Grateful & Appreciative",
+    "resign.template_short": "Short & Direct",
+    "resign.generate": "Generate Letter",
+    "resign.preview": "Your Resignation Letter",
+    "resign.copy": "📋 Copy to Clipboard",
+    "resign.print": "🖨️ Print"
   },
   fr: {
     "lang.en": "Anglais",
@@ -173,8 +192,27 @@ const LANG = {
     "faq.a3": "Oui. Le générateur inclut les boutons Copier, Imprimer et Exporter en texte.",
     "faq.q4": "Dois-je créer un compte pour l'utiliser ?",
     "faq.a4": "Aucun compte ni inscription n'est nécessaire. Remplissez simplement le formulaire et générez votre lettre instantanément.",
-    "geo_def": "<strong>Générateur de lettre de motivation</strong> est un outil en ligne gratuit qui vous aide à créer des lettres de motivation professionnelles en quelques minutes. Choisissez parmi des modèles personnalisables et téléchargez votre lettre au format PDF ou DOCX."
-  }
+    "geo_def": "<strong>Générateur de lettre de motivation</strong> est un outil en ligne gratuit qui vous aide à créer des lettres de motivation professionnelles en quelques minutes. Choisissez parmi des modèles personnalisables et téléchargez votre lettre au format PDF ou DOCX.",
+    "header.resign": "Lettre de Démission",
+    "resign.title": "Générateur de Lettre de Démission — Outil Gratuit en Ligne",
+    "resign.desc": "Générez une lettre de démission professionnelle en quelques secondes. Choisissez parmi des modèles standard, reconnaissant ou court.",
+    "resign.h1": "Générateur de Lettre de Démission",
+    "resign.subtitle": "Créez une lettre de démission professionnelle en quelques secondes — sans inscription",
+    "resign.form_title": "Vos Informations",
+    "resign.name": "Nom Complet",
+    "resign.position": "Votre Poste",
+    "resign.company": "Nom de l'Entreprise",
+    "resign.manager": "Nom du Responsable",
+    "resign.last_day": "Dernier Jour de Travail",
+    "resign.template": "Style de Modèle",
+    "resign.template_standard": "Standard",
+    "resign.template_grateful": "Reconnaissant",
+    "resign.template_short": "Court & Direct",
+    "resign.generate": "Générer la Lettre",
+    "resign.preview": "Votre Lettre de Démission",
+    "resign.copy": "📋 Copier dans le presse-papier",
+    "resign.print": "🖨️ Imprimer"
+   }
 };
 
 let currentLang = "en";

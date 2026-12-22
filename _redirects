@@ -5,3 +5,6 @@
 
 # .html versions → 308 redirect to clean URL
 /index.html / 308
+
+# Clean URLs for tools
+/tools/resignation-letter /tools/resignation-letter/index.html 200
